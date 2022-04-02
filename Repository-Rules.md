@@ -6,5 +6,9 @@
 |CHG|Resource 변경|
 
 ## Development
-Issue 생성 > Branch 생성 > PR 생성 > master merge > build by netlify
+1. Issue 생성
+2. Branch 생성
+3. PR 생성
+4. master merge
+5. netlify 배포
 
